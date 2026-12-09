@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sean Booker C. Orioque | Software Developer</title>
+  <meta name="description" content="Portfolio of Sean Booker C. Orioque, a Computer Science student and software development intern in the Philippines building web and mobile apps.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sean Booker C. Orioque | Software Developer">
+  <meta property="og:description" content="Web and mobile apps built with React, TypeScript, Flutter, Laravel, Firebase and Supabase.">
+  <meta property="og:url" content="https://seanorioque.github.io/portfolio/">
+  <meta property="og:image" content="https://seanorioque.github.io/portfolio/img/menu-ordering.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Set theme before paint to avoid a flash.
+    document.documentElement.dataset.theme = localStorage.getItem('theme') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="brand" href="#top">Sean Orioque</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Sean Booker C. Orioque</h1>
+      <p class="lead">Computer Science student and Software Development Intern from the Philippines. I build web and mobile apps that replace paper processes with working software.</p>
+      <p class="cta">
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn ghost" href="https://github.com/seanorioque">GitHub</a>
+      </p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a Computer Science student expecting to graduate in 2027, currently working as a Software Development Intern. Most of my projects are full-stack systems for real workflows: ordering, visitor logs, procurement approvals, and records management. I've built them with React and TypeScript on the web, Flutter on mobile, and Laravel, Firebase, and Supabase on the back end.</p>
+      <p>I'm looking for internship and entry-level roles in software development and data analysis.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="project-list" class="grid">
+        <noscript><p>Turn on JavaScript to see my projects, or visit <a href="https://github.com/seanorioque">my GitHub</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>TypeScript, JavaScript, Dart, PHP, Python, Java, SQL, HTML, CSS</dd>
+        <dt>Front end</dt><dd>React, Vite, Tailwind CSS, Inertia.js</dd>
+        <dt>Mobile</dt><dd>Flutter, Expo (React Native), Google ML Kit</dd>
+        <dt>Back end &amp; data</dt><dd>Laravel, Node.js, Firebase, Supabase, MySQL, SQLite</dd>
+        <dt>Tools</dt><dd>Git &amp; GitHub, Docker, Playwright, Vercel</dd>
+        <dt>Concepts</dt><dd>Object-oriented design, design patterns, role-based access control</dd>
+      </dl>
+    </section>
+
+    <section id="experience">
+      <h2>Experience &amp; Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Software Development Intern</h3>
+          <!-- TODO: add company, dates, and 2-3 things you did -->
+        </li>
+        <li>
+          <h3>BS Computer Science</h3>
+          <p class="muted">New Era University · Expected 2027</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is through GitHub.</p>
+      <!-- TODO: add a public email (mailto:) and LinkedIn link -->
+      <p class="cta"><a class="btn" href="https://github.com/seanorioque">github.com/seanorioque</a></p>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Sean Booker C. Orioque</p></footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
