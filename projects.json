@@ -3,44 +3,84 @@
     "title": "Digital Menu & QR Ordering System",
     "summary": "Customers browse the menu on their phone, build an order, and show a QR code at the counter. A cashier app scans it, re-prices it from its own menu copy, and records the sale. The owner edits the menu and views sales reports from an admin dashboard.",
     "role": "Sole developer",
-    "tags": ["TypeScript", "React", "Expo (Android)", "Node.js", "Playwright"],
-    "image": "img/menu-ordering.png",
+    "tags": [
+      "TypeScript",
+      "React",
+      "Expo (Android)",
+      "Node.js",
+      "PostgreSQL",
+      "Playwright"
+    ],
+    "image": "img/menu-ordering.webp",
+    "imageSmall": "img/menu-ordering-640.webp",
     "demo": "https://menu-ordering-beta.vercel.app",
-    "code": ""
+    "code": "",
+    "highlights": [
+      "Built a full-stack QR ordering platform with React, Vite, Expo (React Native), Node.js and PostgreSQL in a single monorepo",
+      "Developed a secure REST API on Neon Postgres and Vercel with server-side price validation, device authorization and admin session expiry",
+      "Implemented cashier payment features and a CI/CD pipeline with Playwright end-to-end tests and automatic migration rollback"
+    ]
   },
   {
     "title": "PDTS: Procurement Document Tracking System",
     "summary": "Internal web system that tracks procurement documents across departments, with a multi-stage approval workflow and role-based access from purchase request through budget, approvals, and accounting sign-off.",
     "role": "Major contributor (team project)",
-    "tags": ["Laravel", "React", "Inertia.js", "Tailwind CSS", "MySQL", "Docker", "Playwright"],
+    "tags": [
+      "Laravel",
+      "React",
+      "Inertia.js",
+      "Tailwind CSS",
+      "MySQL",
+      "Docker",
+      "Playwright"
+    ],
     "image": "",
+    "imageSmall": "",
     "demo": "",
-    "code": ""
-  },
-  {
-    "title": "Library Visitor Tracking System",
-    "summary": "Replaces a paper logbook: staff record visitors, track entry and exit times, and see usage reports on an admin dashboard. Sign-in is limited to institutional Google accounts.",
-    "role": "Developer",
-    "tags": ["React", "TypeScript", "Tailwind CSS", "Firebase"],
-    "image": "",
-    "demo": "https://library-visitor-tracking-system.vercel.app",
     "code": ""
   },
   {
     "title": "Gym Check-in & Logging System",
     "summary": "Front-desk kiosk with RFID check-in, client records, rentals and sales, dashboard charts for visits and payments, and CSV export.",
     "role": "Developer",
-    "tags": ["React", "Vite", "Supabase", "Tailwind CSS"],
-    "image": "img/yawyan.png",
+    "tags": [
+      "React",
+      "Vite",
+      "Supabase",
+      "Tailwind CSS"
+    ],
+    "image": "img/yawyan.webp",
+    "imageSmall": "img/yawyan-640.webp",
     "demo": "https://yaw-yan-buhawi-logging-system.vercel.app",
     "code": "https://github.com/seanorioque/YawYan-Buhawi-Logging-System"
+  },
+  {
+    "title": "Library Visitor Tracking System",
+    "summary": "Replaces a paper logbook: staff record visitors, track entry and exit times, and see usage reports on an admin dashboard. Sign-in is limited to institutional Google accounts.",
+    "role": "Developer",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase"
+    ],
+    "image": "",
+    "imageSmall": "",
+    "demo": "https://library-visitor-tracking-system.vercel.app",
+    "code": ""
   },
   {
     "title": "MOA Monitoring System",
     "summary": "Web app for monitoring a university's Memoranda of Agreement, with separate views and permissions for students, faculty, and admins.",
     "role": "Developer",
-    "tags": ["React", "TypeScript", "Tailwind CSS", "Firebase"],
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase"
+    ],
     "image": "",
+    "imageSmall": "",
     "demo": "https://neu-monitoring-app.vercel.app",
     "code": "https://github.com/seanorioque/NEU-MonitoringApp"
   },
@@ -48,17 +88,33 @@
     "title": "Student Mental Health & Wellness Tracker",
     "summary": "Mood tracking, habit building, anonymous peer support, and a resource library for university students, structured around the SECI knowledge-management model.",
     "role": "Contributor (team project)",
-    "tags": ["React", "Vite", "Supabase"],
-    "image": "img/wellness.png",
+    "tags": [
+      "React",
+      "Vite",
+      "Supabase"
+    ],
+    "image": "img/wellness.webp",
+    "imageSmall": "img/wellness-640.webp",
     "demo": "https://student-mental-health-and-wellness-two.vercel.app",
-    "code": "https://github.com/angelynbondoc/Student-Mental-Health-and-Wellness-Tracker"
+    "code": "https://github.com/angelynbondoc/Student-Mental-Health-and-Wellness-Tracker",
+    "highlights": [
+      "Built a peer-community wellness platform in React + Vite with 8+ feature modules",
+      "Restricted authentication to verified @neu.edu.ph accounts using Google OAuth and Supabase, resolving redirect race conditions in the callback flow",
+      "Developed an admin moderation dashboard with tabbed content review and stat cards"
+    ]
   },
   {
     "title": "Barcode Capture",
     "summary": "Offline mobile app that scans 1D barcodes and QR codes with Google ML Kit and keeps a searchable local history. No network, no account.",
     "role": "Developer",
-    "tags": ["Flutter", "Dart", "ML Kit", "SQLite"],
+    "tags": [
+      "Flutter",
+      "Dart",
+      "ML Kit",
+      "SQLite"
+    ],
     "image": "",
+    "imageSmall": "",
     "demo": "https://drive.google.com/file/d/1pPjIBn1EW5Uw5OekcpW-5MfJJe4Zhxjj/view?usp=sharing",
     "demoLabel": "Demo video",
     "code": "https://github.com/seanorioque/Barcode-Scanner-"
@@ -67,8 +123,13 @@
     "title": "TindaScan",
     "summary": "Mobile app for sari-sari store owners to scan products, record sales, and keep track of items. In progress.",
     "role": "Developer",
-    "tags": ["Flutter", "Dart", "Kotlin"],
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Kotlin"
+    ],
     "image": "",
+    "imageSmall": "",
     "demo": "",
     "code": "https://github.com/seanorioque/sukiscan"
   }

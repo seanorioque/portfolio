@@ -5,12 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sean Booker C. Orioque | Software Developer</title>
   <meta name="description" content="Portfolio of Sean Booker C. Orioque, a Computer Science student and software development intern in the Philippines building web and mobile apps.">
+  <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sean Booker C. Orioque | Software Developer">
   <meta property="og:description" content="Web and mobile apps built with React, TypeScript, Flutter, Laravel, Firebase and Supabase.">
   <meta property="og:url" content="https://seanorioque.github.io/portfolio/">
-  <meta property="og:image" content="https://seanorioque.github.io/portfolio/img/menu-ordering.png">
+  <meta property="og:image" content="https://seanorioque.github.io/portfolio/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="750">
+  <meta property="og:image:alt" content="Screenshot of the Digital Menu & QR Ordering System">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://seanorioque.github.io/portfolio/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23B8400F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script>
     // Set theme before paint to avoid a flash.
@@ -22,79 +31,182 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav">
-    <a class="brand" href="#top">Sean Orioque</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+    <div class="container nav-inner">
+      <a class="brand" href="#top">sean<span>.</span>orioque</a>
+      <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-resume" href="resume.pdf" download="Sean-Orioque-Resume.pdf">Résumé <span aria-hidden="true">↓</span></a>
+      </nav>
+      <button id="theme" class="icon-btn" type="button" aria-label="Switch to dark theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
   </header>
 
   <main id="main">
-    <section id="top" class="hero">
-      <p class="eyebrow">Hi, I'm</p>
-      <h1>Sean Booker C. Orioque</h1>
-      <p class="lead">Computer Science student and Software Development Intern from the Philippines. I build web and mobile apps that replace paper processes with working software.</p>
-      <p class="cta">
-        <a class="btn" href="#projects">See my projects</a>
-        <a class="btn ghost" href="https://github.com/seanorioque">GitHub</a>
-      </p>
+    <section id="top" class="hero container">
+      <div class="hero-copy">
+        <p class="kicker">Sean Booker C. Orioque</p>
+        <h1>I build web and mobile apps that turn <em>paper processes</em> into working software.</h1>
+        <p class="lead">Computer Science student and Software Development Intern in the Philippines, open to internships and entry-level roles in software development and data analysis.</p>
+        <p class="cta">
+
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </p>
+      </div>
+      <aside class="term" aria-label="Quick facts">
+        <p class="term-bar" aria-hidden="true"><span></span><span></span><span></span></p>
+        <div class="term-body">
+          <p><span class="prompt" aria-hidden="true">$</span> <span class="typed">whoami</span></p>
+          <p class="out">sean_orioque</p>
+          <dl>
+            <dt>role</dt><dd>CS student · SWE intern</dd>
+            <dt>school</dt><dd>New Era University, 2027</dd>
+            <dt>based</dt><dd>Philippines</dd>
+            <dt>stack</dt><dd>React · TS · Flutter · Laravel</dd>
+            <dt>open_to</dt><dd>dev &amp; data roles</dd>
+          </dl>
+        </div>
+      </aside>
     </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>I'm a Computer Science student expecting to graduate in 2027, currently working as a Software Development Intern. Most of my projects are full-stack systems for real workflows: ordering, visitor logs, procurement approvals, and records management. I've built them with React and TypeScript on the web, Flutter on mobile, and Laravel, Firebase, and Supabase on the back end.</p>
-      <p>I'm looking for internship and entry-level roles in software development and data analysis.</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
+    <section id="projects" class="container section">
+      <p class="eyebrow"><span>01</span> Projects</p>
+      <h2>Selected work.</h2>
+      <div id="filters" class="filters" role="group" aria-label="Filter projects by technology"></div>
+      <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
       <div id="project-list" class="grid">
         <noscript><p>Turn on JavaScript to see my projects, or visit <a href="https://github.com/seanorioque">my GitHub</a>.</p></noscript>
       </div>
+      <p class="show-all-wrap"><button id="show-all" class="btn ghost" type="button" aria-expanded="false" aria-controls="project-list" hidden>See all projects</button></p>
     </section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <dt>Languages</dt><dd>TypeScript, JavaScript, Dart, PHP, Python, Java, SQL, HTML, CSS</dd>
-        <dt>Front end</dt><dd>React, Vite, Tailwind CSS, Inertia.js</dd>
-        <dt>Mobile</dt><dd>Flutter, Expo (React Native), Google ML Kit</dd>
-        <dt>Back end &amp; data</dt><dd>Laravel, Node.js, Firebase, Supabase, MySQL, SQLite</dd>
-        <dt>Tools</dt><dd>Git &amp; GitHub, Docker, Playwright, Vercel</dd>
-        <dt>Concepts</dt><dd>Object-oriented design, design patterns, role-based access control</dd>
-      </dl>
+    <section id="about" class="container section">
+      <p class="eyebrow"><span>02</span> About</p>
+      <div class="split">
+        <h2>Full-stack systems for real workflows.</h2>
+        <div class="prose">
+          <p>I'm a Computer Science student expecting to graduate in 2027, currently working as a Software Development Intern. Most of my projects are full-stack systems for real workflows: ordering, visitor logs, procurement approvals, and records management. I've built them with React and TypeScript on the web, Flutter on mobile, and Laravel, Firebase, and Supabase on the back end.</p>
+          <p>I'm looking for internship and entry-level roles in software development and data analysis.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="experience">
-      <h2>Experience &amp; Education</h2>
-      <ol class="timeline">
-        <li>
-          <h3>Software Development Intern</h3>
-          <!-- TODO: add company, dates, and 2-3 things you did -->
-        </li>
-        <li>
-          <h3>BS Computer Science</h3>
-          <p class="muted">New Era University · Expected 2027</p>
-        </li>
-      </ol>
+    <section id="skills" class="container section">
+      <p class="eyebrow"><span>03</span> Skills</p>
+      <div class="split">
+        <h2>Tools I work with.</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>PHP</li><li>Dart</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web &amp; mobile</h3>
+            <ul class="chips"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li><li>Laravel</li><li>Inertia.js</li><li>Flutter</li><li>Expo (React Native)</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; analysis</h3>
+            <ul class="chips"><li>pandas</li><li>NumPy</li><li>Exploratory data analysis</li><li>Regression &amp; classification</li><li>A/B &amp; hypothesis testing</li><li>Descriptive statistics</li><li>Data cleaning</li><li>Feature engineering</li><li>Web scraping (BeautifulSoup, Playwright)</li><li>ETL (Pentaho)</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Visualization &amp; BI</h3>
+            <ul class="chips"><li>Tableau</li><li>Power BI</li><li>IBM Cognos Analytics</li><li>Matplotlib</li><li>Seaborn</li><li>Plotly</li><li>Excel (PivotTables, XLOOKUP, Power Query)</li><li>Google Sheets</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Databases</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li><li>Firebase</li><li>SQLite</li><li>Schema design</li><li>Query optimization</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Machine learning</h3>
+            <ul class="chips"><li>PyTorch</li><li>scikit-learn</li><li>Computer vision (YOLOv8)</li><li>Model evaluation</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="chips"><li>Git &amp; GitHub</li><li>Docker</li><li>Playwright</li><li>Jupyter</li><li>Google Colab</li><li>VS Code</li><li>Vercel</li></ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>I'm open to internship and entry-level opportunities. Email is the best way to reach me.</p>
-      <p class="cta">
+    <section id="experience" class="container section">
+      <p class="eyebrow"><span>04</span> Experience &amp; Education</p>
+      <div class="split">
+        <h2>Where I've been.</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">Sep 2026 – Present</p>
+            <h3>Software Development Intern</h3>
+            <p class="muted">Agricultural Training Institute</p>
+            <ul>
+              <li>Continued development of a web-based procurement tracking system for the Bids and Awards Committee (BAC), working from existing legacy code.</li>
+              <li>Built a reusable web-based survey form with an admin analytics dashboard to collect and summarize BAC feedback.</li>
+              <li>Wrote a Software Requirements Specification (SRS) and reviewed features with the supervisor before implementation.</li>
+            </ul>
+          </li>
+          <li>
+            <p class="when">Expected 2027</p>
+            <h3>BS Computer Science</h3>
+            <p class="muted">New Era University</p>
+          </li>
+          <li>
+            <p class="when">Certifications</p>
+            <h3>IBM Data Analyst Professional Certificate</h3>
+            <h3>DataCamp SQL Associate</h3>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <p class="eyebrow"><span>05</span> Contact</p>
+      <h2 class="big">Let's work together.</h2>
+      <p class="lead">I'm open to internship and entry-level opportunities. Email is the best way to reach me.</p>
+      <div class="email-row">
         <a class="btn" href="mailto:seanorioque23@gmail.com">seanorioque23@gmail.com</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/seanorioque/">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/seanorioque">GitHub</a>
-      </p>
+        <button id="copy-email" class="btn ghost copy" type="button" data-email="seanorioque23@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+          <span>Copy email</span>
+        </button>
+        <p id="copy-status" class="visually-hidden" aria-live="polite"></p>
+      </div>
+      <ul class="contact-links">
+        <li><a href="resume.pdf" download="Sean-Orioque-Resume.pdf">Download résumé<span class="muted">PDF, 90 KB</span><span aria-hidden="true">↓</span></a></li>
+        <li><a href="https://www.linkedin.com/in/seanorioque/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/seanorioque" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
     </section>
   </main>
 
-  <footer><p>© <span id="year"></span> Sean Booker C. Orioque</p></footer>
+  <dialog id="project-dialog" class="dialog" aria-labelledby="dlg-title">
+    <div class="dialog-inner">
+      <button class="icon-btn dialog-close" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="dialog-media"></div>
+      <div class="dialog-body">
+        <p class="num" id="dlg-num"></p>
+        <h2 id="dlg-title"></h2>
+        <p class="role" id="dlg-role"></p>
+        <p id="dlg-summary"></p>
+        <div id="dlg-highlights"></div>
+        <h3 class="dlg-label">Tech used</h3>
+        <ul class="tags" id="dlg-tags"></ul>
+        <p class="links" id="dlg-links"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="container"><p>© <span id="year"></span> Sean Booker C. Orioque · Built with plain HTML, CSS &amp; JS</p></footer>
 
   <script src="main.js"></script>
 </body>
