@@ -13,6 +13,7 @@
     ],
     "image": "img/menu-ordering.webp",
     "imageSmall": "img/menu-ordering-640.webp",
+    "video": "video/explainer.mp4",
     "demo": "https://menu-ordering-beta.vercel.app",
     "code": "",
     "highlights": [
@@ -34,8 +35,10 @@
       "Docker",
       "Playwright"
     ],
-    "image": "",
-    "imageSmall": "",
+    "image": "img/pdts.webp",
+    "imageSmall": "img/pdts-640.webp",
+    "video": "video/pdts-explainer.mp4",
+    "alt": "PDTS dashboard listing procurement documents with their current approval stage and status",
     "demo": "",
     "code": ""
   },
