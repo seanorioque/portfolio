@@ -436,3 +436,50 @@ body:has(.dialog[open]) { overflow: hidden; }
 .contact-links a:hover span[aria-hidden] { transform: translate(3px, -3px); }
 .contact-links a[download]:hover span[aria-hidden] { transform: translateY(3px); }
 .contact-links .muted { font: 400 var(--step--1) var(--font-mono); margin-left: auto; }
+
+/* ---------- Crazy mode ---------- */
+.crazy-btn {
+  display: flex; align-items: center; gap: .35rem; flex-shrink: 0;
+  font: 600 .85rem var(--font-mono); padding: .35rem .8rem; cursor: pointer;
+  border: 1px solid var(--line); border-radius: var(--radius-pill); background: none; color: var(--text);
+}
+@media (max-width: 759px) {
+  .nav-inner { gap: var(--space-3); }
+  .crazy-btn { width: 2.5rem; height: 2.5rem; padding: 0; justify-content: center; font-size: 1.1rem; }
+  .crazy-label { display: none; }
+}
+.crazy .crazy-btn { animation: rgb .3s linear infinite, spin .6s linear infinite; color: #fff; border-color: #fff; }
+.crazy body { animation: rgb .8s linear infinite; cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><text y='32' font-size='32'>🤪</text></svg>") 0 0, auto; }
+.crazy * { font-family: "Comic Sans MS", "Comic Neue", cursive !important; }
+.crazy :is(.nav, main, main section, footer) { background: transparent !important; }
+/* Floating elements must not widen the page into sideways scrolling. */
+html.crazy, .crazy body { overflow-x: clip; }
+.crazy { --f: 1; }
+@media (max-width: 759px) { .crazy { --f: .35; } }
+.crazy main { animation: shake .25s linear infinite, hue 1.5s linear infinite; }
+.crazy :is(main, footer) :is(h1, h2, h3, p, a, img, li, button, figure, span),
+.crazy .nav :is(.brand, nav a) { animation: float 2s ease-in-out infinite alternate, rainbow-text .5s steps(1) infinite; }
+.crazy :is(main, footer) :nth-child(2n) { animation-duration: 1.3s, .4s; animation-direction: alternate-reverse; }
+.crazy :is(main, footer) :nth-child(3n) { animation-duration: 3s, .7s; }
+.crazy :is(main, footer) :nth-child(5n) { animation-name: spin, rainbow-text; animation-duration: 2.5s, .5s; animation-timing-function: linear; }
+.crazy :is(h1, h2) { text-shadow: 4px 4px 0 #ff0, -4px -4px 0 #f0f, 8px 8px 0 #0ff; }
+.memes { position: fixed; inset: 0; z-index: 50; overflow: hidden; pointer-events: none; }
+.meme {
+  position: absolute; width: min(var(--w), 45vw); pointer-events: auto; cursor: pointer; border-radius: 8px; border: 4px solid #ff0;
+  box-shadow: 0 8px 30px #000a; animation: pop .3s cubic-bezier(.3, 1.8, .5, 1) both, fly 1.5s ease-in-out .3s infinite alternate;
+}
+@keyframes rgb { 0%, 100% { background-color: #f00; } 33% { background-color: #0f0; } 66% { background-color: #00f; } }
+@keyframes rainbow-text { 0% { color: #f00; } 25% { color: #ff0; } 50% { color: #0ff; } 75% { color: #f0f; } }
+@keyframes hue { to { filter: hue-rotate(360deg); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes shake {
+  0%, 100% { translate: 0 0; } 25% { translate: 6px -4px; } 50% { translate: -5px 5px; } 75% { translate: 4px 6px; }
+}
+@keyframes float {
+  0% { transform: translate(0, 0) rotate(0) scale(1); }
+  33% { transform: translate(calc(var(--f) * 120px), calc(var(--f) * -80px)) rotate(25deg) scale(1.3); }
+  66% { transform: translate(calc(var(--f) * -140px), calc(var(--f) * 60px)) rotate(-30deg) scale(.8); }
+  100% { transform: translate(calc(var(--f) * 60px), calc(var(--f) * 100px)) rotate(15deg) scale(1.15); }
+}
+@keyframes pop { from { transform: scale(0) rotate(720deg); } to { transform: scale(1) rotate(var(--r)); } }
+@keyframes fly { to { transform: translate(var(--dx), var(--dy)) rotate(calc(var(--r) * -2)) scale(1.2); } }
