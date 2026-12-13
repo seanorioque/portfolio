@@ -54,6 +54,7 @@
     ],
     "image": "img/yawyan.webp",
     "imageSmall": "img/yawyan-640.webp",
+    "video": "video/gym-rfid-explainer.mp4",
     "demo": "https://yaw-yan-buhawi-logging-system.vercel.app",
     "code": "https://github.com/seanorioque/YawYan-Buhawi-Logging-System"
   },

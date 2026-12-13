@@ -64,8 +64,11 @@ function Card({ p, i, hidden, onOpen }) {
 
 function ProjectDialog({ selected, onClose }) {
   const ref = useRef(null);
+  // Keep the last project rendered while the dialog fades out after closing.
+  const last = useRef(null);
+  if (selected) last.current = selected;
   useEffect(() => { if (selected) ref.current.showModal(); }, [selected]);
-  const { p, i } = selected || {};
+  const { p, i } = last.current || {};
   return (
     // Click on the backdrop closes the dialog.
     <dialog ref={ref} className="dialog" aria-labelledby="dlg-title" onClose={onClose} onClick={e => e.target === ref.current && ref.current.close()}>

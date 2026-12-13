@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import Reveal from './Reveal.jsx';
 import Projects from './Projects.jsx';
 import Hero from './Hero.jsx';
@@ -8,6 +9,37 @@ const SECTIONS = ['projects', 'about', 'skills', 'experience', 'contact'];
 
 function Eyebrow({ n, children }) {
   return <Reveal as="p" className="eyebrow"><span>{n}</span> {children}</Reveal>;
+}
+
+// Giphy meme GIFs that pop up in crazy mode.
+const MEMES = ['Ju7l5y9osyymQ', '13CoXDiaCcCoyk', 'l0MYt5jPR6QX5pnqM', 'JIX9t2j0ZTN9S', 'QMHoU66sBXqqLqYvGO', 'xT0xeJpnrWC4XWblEk', '5VKbvrjxpVJCM', '3o7btPCcdNniyf0ArS']
+  .map(id => `https://media.giphy.com/media/${id}/giphy.gif`);
+
+function Crazy() {
+  const [on, setOn] = useState(false);
+  const [memes, setMemes] = useState([]);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('crazy', on);
+    if (!on) { setMemes([]); return; }
+    const t = setInterval(() => setMemes(m => [...m.slice(-24), {
+      key: Date.now(), src: MEMES[Math.floor(Math.random() * MEMES.length)],
+      x: Math.random() * 85, y: Math.random() * 80, r: Math.random() * 90 - 45,
+      w: 120 + Math.random() * 260, dx: Math.random() * 60 - 30, dy: Math.random() * 60 - 30,
+    }]), 400);
+    return () => clearInterval(t);
+  }, [on]);
+
+  return <>
+    <button className="crazy-btn" type="button" aria-pressed={on} aria-label={on ? 'Calm' : 'Crazy'} onClick={() => setOn(!on)}>
+      <span aria-hidden="true">{on ? '😌' : '🤪'}</span><span className="crazy-label" aria-hidden="true">{on ? 'Calm' : 'Crazy'}</span>
+    </button>
+    {createPortal(<div className="memes">{memes.map(m => (
+      <img key={m.key} className="meme" src={m.src} alt="Meme GIF (click to dismiss)"
+        style={{ left: `${m.x}vw`, top: `${m.y}vh`, '--w': `${m.w}px`, '--r': `${m.r}deg`, '--dx': `${m.dx}vw`, '--dy': `${m.dy}vh` }}
+        onClick={() => setMemes(ms => ms.filter(x => x.key !== m.key))} />
+    ))}</div>, document.body)}
+  </>;
 }
 
 function Header() {
@@ -63,6 +95,7 @@ function Header() {
           ))}
           <a className="nav-resume" {...RESUME}>Résumé <span aria-hidden="true">↓</span></a>
         </nav>
+        <Crazy />
         <button id="theme" className="icon-btn" type="button" aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`} onClick={toggleTheme}>
           <svg className="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
           <svg className="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>

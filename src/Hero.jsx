@@ -124,15 +124,30 @@ export default function Hero() {
 
           <div className="app">
             <div className="app-card">
-              <p className="app-k">Developer profile</p>
-              <h1 data-k="name">{NAME}</h1>
-              <p className="pill" data-k="role">Software Development Intern</p>
-              <p className="app-k">School</p>
-              <p data-k="school">New Era University · BS Computer Science, 2027</p>
-              <p className="app-k">Stack</p>
-              <ul className="app-chips" data-k="stack">{STACK.map(t => <li key={t}>{t}</li>)}</ul>
-              <p className="app-k">Open to</p>
-              <ul className="toggles" data-k="open">{OPEN.map(t => <li key={t}>{t}</li>)}</ul>
+              <div className="app-bar" aria-hidden="true"><i /><i /><i /><span>profile.app/sean</span></div>
+              <div className="app-body">
+                <div className="app-head">
+                  <span className="avatar" aria-hidden="true">SO</span>
+                  <div>
+                    <p className="app-k">Developer profile <span className="live">Available</span></p>
+                    <h1 data-k="name">{NAME}</h1>
+                    <p className="pill" data-k="role">Software Development Intern</p>
+                  </div>
+                </div>
+                <div className="app-field">
+                  <p className="app-k">School</p>
+                  <p data-k="school">New Era University · BS Computer Science, 2027</p>
+                </div>
+                <div className="app-field">
+                  <p className="app-k">Stack</p>
+                  <ul className="app-chips" data-k="stack">{STACK.map(t => <li key={t}>{t}</li>)}</ul>
+                </div>
+                <div className="app-field">
+                  <p className="app-k">Open to</p>
+                  <ul className="toggles" data-k="open">{OPEN.map(t => <li key={t}>{t}</li>)}</ul>
+                </div>
+              </div>
+              <p className="app-foot" aria-hidden="true">Digitized from Form DIS-01 · synced just now</p>
             </div>
           </div>
         </div>
